@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JaverPortfolio - Skills</title>
+    <link rel="stylesheet" href="css/skills.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js">
+    </script>
+</head>
+
+<body>
+
+    <!-- Header Navigation (no changes) -->
+    <header class="header">
+        <div class="logo">
+            <span class="my">MY</span><span class="project">PORTFOLIO</span>
+        </div>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="aboutme.html">ABOUT ME</a></li>
+                <li><a href="projects.html">PROJECTS</a></li>
+                <li><a href="skills.html" class="active">SKILLS</a></li>
+                <li><a href="#contact" class="contact-button" id="contact-button">MESSAGE</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section (no changes) -->
+    <section class="hero-name-section">
+        <h1 class="hero-title">My<a>Skills</a></h1>
+    </section>
+
+    <!-- Projects Introduction (brief intro, no changes) -->
+    <section class="skills-intro">
+        <div class="intro-container">
+            <h2>Growing Through Technology</h2>
+            <p>
+                A growing set of technical skills developed through hands-on projects, continuous learning, and
+                real-world problem-solving. Each skill reflects my commitment to building efficient, user-focused
+                solutions.
+            </p>
+        </div>
+    </section>
+
+    <hr>
+
+    <!-- Skills Sections (insert after <hr>) -->
+    <section class="skills-section">
+        <!-- Technical Skills (1 column with progress bars) -->
+        <div class="skills-category technical-skills">
+            <h2 class="category-title">Technical Skills</h2>
+            <div class="skills-list one-column">
+                <div class="skill-item">
+                    <span class="skill-name">Java</span>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="85"></div>
+                    </div>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">HTML</span>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="73"></div>
+                    </div>
+                    <span class="skill-percent">73%</span>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">CSS</span>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="70"></div>
+                    </div>
+                    <span class="skill-percent">70%</span>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">Javascript</span>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="55"></div>
+                    </div>
+                    <span class="skill-percent">55%</span>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">VB.net</span>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="71"></div>
+                    </div>
+                    <span class="skill-percent">71%</span>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">PHP</span>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="75"></div>
+                    </div>
+                    <span class="skill-percent">75%</span>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">XML</span>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="65"></div>
+                    </div>
+                    <span class="skill-percent">65%</span>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">C#</span>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="30"></div>
+                    </div>
+                    <span class="skill-percent">30%</span>
+                </div>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- Tools (2 columns, no progress bars) -->
+        <div class="skills-category tools">
+            <h2 class="category-title">Tools</h2>
+            <div class="skills-list two-columns">
+                <div class="skill-item">
+                    <span class="skill-name">Visual Studio Code</span>
+                    <img class="tool-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="Visual Studio Code logo">
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">Visual Studio Basic</span>
+                    <img class="tool-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" alt="Visual Studio logo">
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">XAMPP</span>
+                    <img class="tool-logo" src="../images/xampp.png" alt="XAMPP logo">
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">Git &amp; GitHub</span>
+                    <img class="tool-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub logo">
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">Android Studio</span>
+                    <img class="tool-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" alt="Android Studio logo">
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">Figma</span>
+                    <img class="tool-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma logo">
+                </div>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- Soft Skills (2 columns with progress bars) -->
+        <div class="skills-category soft-skills">
+            <h2 class="category-title">Soft Skills</h2>
+            <div class="skills-list two-columns">
+                <div class="skill-item">
+                    <span class="skill-name">Communication</span>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="85"></div>
+                    </div>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">Problem-Solving</span>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="82"></div>
+                    </div>
+                    <span class="skill-percent">82%</span>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">Analytical-Thinking</span>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="80"></div>
+                    </div>
+                    <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">Decision Making</span>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="85"></div>
+                    </div>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">Accountability</span>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="90"></div>
+                    </div>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">Adaptibility</span>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="75"></div>
+                    </div>
+                    <span class="skill-percent">75%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Modal -->
+    <div class="contact-modal" id="contact-modal">
+        <div class="contact-modal-overlay" id="contact-modal-overlay"></div>
+        <div class="contact-modal-content">
+            <button class="contact-modal-close" id="contact-modal-close">&times;</button>
+            <div class="contact-form-section">
+                <h3 class="contact-form-title">Send Me a Message</h3>
+                            <div class="contact-divider"></div>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" name="from_name" id="from_name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="from_email" id="from_email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" id="message" placeholder="Your Message" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="contact-submit-btn">Send Message</button>
+                    <div id="form-message" class="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-column footer-tagline">
+                <h3 class="footer-heading">Tagline</h3>
+                <p class="footer-tagline-text">Build Smarter and Better with Javer</p>
+            </div>
+            <div class="footer-column footer-contact">
+                <h3 class="footer-heading">Contact</h3>
+                <p class="footer-contact-item">cabutotanjanjavervalery@gmail.com</p>
+                <p class="footer-contact-item">0963-221-6131</p>
+            </div>
+            <div class="footer-column footer-social">
+                <h3 class="footer-heading">Social Links</h3>
+                <div class="footer-social-links">
+                    <a href="https://x.com/dynwary" target="_blank" class="footer-social-icon" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://www.facebook.com/jan.javer.valery.cabutotan.2025/" target="_blank"
+                        class="footer-social-icon" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/dynwary/" target="_blank" class="footer-social-icon"
+                        aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@ishtmapnts" target="_blank" class="footer-social-icon"
+                        aria-label="TikTok">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-bottom-divider"></div>
+            <p class="footer-copy">&copy; <span id="current-year">2026</span> Jan Javer Cabutotan. All rights reserved.</p>
+        </div>
+    </footer>
+    <button id="hire-me-fab" class="hire-me-fab">Hire <p>Me</p></button>
+
+    <div id="hire-me-modal" class="hire-me-modal">
+        <div class="hire-me-modal-content">
+            <span class="hire-me-close">&times;</span>
+            <h2>Project Inquiry</h2>
+            <form id="hire-me-form">
+                <div class="form-group">
+                    <label for="hm-name">Name</label>
+                    <input type="text" id="hm-name" name="from_name" required>
+                </div>
+                <div class="form-group">
+                    <label for="hm-email">Email</label>
+                    <input type="email" id="hm-email" name="from_email" required>
+                </div>
+                <div class="form-group">
+                    <label for="hm-type">Project Type</label>
+                    <select id="hm-type" name="project_type">
+                        <option value="Website">Website</option>
+                        <option value="Web App">Application</option>
+                        <option value="System">System</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="hm-desc">Project Description</label>
+                    <textarea id="hm-desc" name="message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Inquiry</button>
+                <div class="hire-me-message"></div>
+            </form>
+        </div>
+    </div>
+    <script src="js/hire-me.js"></script>
+    <script src="js/contact.js"></script>
+    <script>
+        const yearSpan = document.getElementById('current-year');
+        if (yearSpan) {
+            yearSpan.textContent = new Date().getFullYear();
+        }
+
+        // Animate skills progress bars whenever they enter/leave the viewport
+        const progressBarContainers = document.querySelectorAll('.skills-section .progress-bar');
+
+        if (progressBarContainers.length) {
+            // Start all bars at 0%
+            progressBarContainers.forEach(container => {
+                const bar = container.querySelector('.progress');
+                if (bar) {
+                    bar.style.width = '0%';
+                }
+            });
+
+            const handleIntersect = (entries) => {
+                entries.forEach(entry => {
+                    const container = entry.target;
+                    const bar = container.querySelector('.progress');
+                    if (!bar) return;
+
+                    const target = bar.getAttribute('data-progress') || '0';
+
+                    if (entry.isIntersecting) {
+                        // Element is in view (or near), fill to target
+                        bar.style.width = target + '%';
+                    } else {
+                        // Element is out of view (or near leaving), reset
+                        bar.style.width = '0%';
+                    }
+                });
+            };
+
+            const observer = new IntersectionObserver(handleIntersect, {
+                root: null,
+                threshold: 0.3
+            });
+
+            progressBarContainers.forEach(container => observer.observe(container));
+        }
+    </script>
+</body>
+
+</html>
